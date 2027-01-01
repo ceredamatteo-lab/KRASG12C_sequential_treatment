@@ -26,7 +26,7 @@ library(biomaRt)
 
 
 # setting -----
-source('Script/utils//environment.R')
+source("Script/utils/environment.R")
 source("Script/utils/config_signatures.R")
 source("Script/utils/utils_RNA.R")
 
@@ -132,7 +132,7 @@ write.csv(deg, 'Tables/MEM_MEP_deg.csv', quote = F, row.names = F)
 
 
 supp = subset(deg, padj < 0.01 & abs(log2FoldChange) > 0.5)
-supp = supp[,c(1:9, 14)]
+supp = supp[,c(1:9, 13)]
 write.csv(supp, 'Tables/Supplementary__MEM_MEP_DEG.csv', quote = F, row.names = F)
 
 

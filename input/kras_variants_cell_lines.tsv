@@ -1,0 +1,68 @@
+cell_line	locus	population	library	chrom	pos	ref	alt	region	protein	acquired	mutect2_filter	mutect2_ref	mutect2_alt	mutect2_depth	strelka_filter	strelka_ref	strelka_alt	strelka_depth	normal_ref	normal_alt	max_af
+Calu-1	endogenous	Sotorasib	caks-cal01-51-050-010	chr12	25206905	C	A	UTR3		1	haplotype;orientation;weak_evidence	27	2	29							
+Calu-1	endogenous	Sotorasib	caks-cal01-51-050-010	chr12	25215090	C	A	intronic		1					LowEVS	29	7	46			0.001371
+Calu-1	endogenous	Sotorasib	caks-cal01-51-050-010	chr12	25239958	CA	C	intronic		1	contamination;slippage;weak_evidence	31	3	34							0.001678
+Calu-1	endogenous	Sotorasib	caks-cal01-51-050-010	chr12	25245351	C	A	coding	G12C	0	PASS	13	34	47	PASS	13	39	52			
+Calu-1	endogenous	Adagrasib	caks-cal01-51-050-020	chr12	25208581	TA	T	UTR3		1	PASS	44	7	51	PASS	43	7	52			
+Calu-1	endogenous	Adagrasib	caks-cal01-51-050-020	chr12	25218945	GTT	GT	intronic		1	clustered_events;contamination;germline;multiallelic	12	4	57							
+Calu-1	endogenous	Adagrasib	caks-cal01-51-050-020	chr12	25221133	C	A	intronic		1					LowEVS	42	5	53			
+Calu-1	endogenous	Adagrasib	caks-cal01-51-050-020	chr12	25221234	CTTT	C	intronic		1	contamination;germline;multiallelic;weak_evidence	32	2	37							0.0006131
+Calu-1	endogenous	Adagrasib	caks-cal01-51-050-020	chr12	25221234	CTTT	CT	intronic		1	contamination;germline;multiallelic;weak_evidence	32	3	37							
+Calu-1	endogenous	Adagrasib	caks-cal01-51-050-020	chr12	25225859	G	T	intronic		1					LowEVS	40	3	43			
+Calu-1	endogenous	Adagrasib	caks-cal01-51-050-020	chr12	25239958	CA	C	intronic		1	contamination;slippage;weak_evidence	45	3	48							0.001678
+Calu-1	endogenous	Adagrasib	caks-cal01-51-050-020	chr12	25245351	C	A	coding	G12C	0	PASS	13	47	60	PASS	14	47	61			
+Calu-1	endogenous	Adagrasib	caks-cal01-51-050-020	chr12	25248607	GA	G	intronic		1	contamination;slippage;weak_evidence	42	3	45							0.0004912
+Calu-1	endogenous	Parental	caks-cal01-51-050-000	chr12	25245351	C	A	coding	G12C	0	PASS	20	71	91	PASS	20	72	93			
+MEF	endogenous	Sotorasib	caks-mep01-53-050-010	chr6	145162659	T	TAACA	UTR3		1					LowEVS	0	29	33			
+MEF	endogenous	Sotorasib	caks-mep01-53-050-010	chr6	145165225	C	CAAAAG	UTR3		1					LowEVS	0	36	36			
+MEF	endogenous	Sotorasib	caks-mep01-53-050-010	chr6	145166229	G	GAA	UTR3		1					LowEVS	0	22	23			
+MEF	endogenous	Sotorasib	caks-mep01-53-050-010	chr6	145166908	C	A	intronic		1					LowEVS	20	2	22			
+MEF	endogenous	Sotorasib	caks-mep01-53-050-010	chr6	145170890	C	T	intronic		1					LowEVS	32	2	34			
+MEF	endogenous	Sotorasib	caks-mep01-53-050-010	chr6	145178427	C	A	intronic		1					LowEVS	26	2	28			
+MEF	endogenous	Sotorasib	caks-mep01-53-050-010	chr6	145180840	C	A	intronic		1					LowEVS	13	4	22			
+MEF	endogenous	Sotorasib	caks-mep01-53-050-010	chr6	145183529	GT	G	intronic		1					LowEVS	0	24	24			
+MEF	endogenous	Sotorasib	caks-mep01-53-050-010	chr6	145184170	TA	T	intronic		1	germline;multiallelic;normal_artifact;slippage	2	2	24							
+MEF	endogenous	Sotorasib	caks-mep01-53-050-010	chr6	145186076	T	C	intronic		1					LowEVS	29	2	31			
+MEF	endogenous	Sotorasib	caks-mep01-53-050-010	chr6	145190710	T	C	intronic		1					LowEVS	32	2	34			
+MEF	endogenous	Sotorasib	caks-mep01-53-050-010	chr6	145193102	GAC	G	UTR5		1					LowEVS	0	21	23			
+MEF	endogenous	Sotorasib	caks-mep01-53-050-010	chr6	145193182	A	T	UTR5		1					LowEVS	17	2	19			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145162741	T	C	UTR3		1					LowEVS	19	2	21			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145163538	C	A	UTR3		1					LowEVS	14	2	16			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145163856	A	G	UTR3		1					LowEVS	9	2	11			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145165110	T	C	UTR3		1					LowEVS	16	2	18			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145165225	C	CAAAAG	UTR3		1					LowEVS	0	27	27			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145168093	G	T	intronic		1					LowEVS	18	2	20			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145168802	C	A	intronic		1	weak_evidence	7	2	9	LowEVS	7	2	9			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145170094	G	T	intronic		1					LowEVS	12	2	14			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145170345	G	T	intronic		1					LowEVS	15	2	18			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145170518	A	G	intronic		1					LowEVS	20	2	22			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145170723	C	A	intronic		1	weak_evidence	8	2	10	LowEVS	8	2	11			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145170802	G	T	intronic		1					LowEVS	14	2	18			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145171455	C	A	intronic		1					LowEVS	20	2	22			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145172246	C	A	intronic		1					LowEVS	6	2	8			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145174879	C	A	intronic		1					LowEVS	23	2	25			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145174891	T	C	intronic		1					LowEVS	20	2	22			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145175568	C	A	intronic		1					LowEVS	17	2	19			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145175740	C	A	intronic		1					LowEVS	10	2	12			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145176565	T	C	intronic		1					PASS	20	3	25			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145176610	G	T	intronic		1					LowEVS	19	2	22			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145177195	C	A	intronic		1					LowEVS	11	2	13			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145177813	G	T	splicing		1					LowEVS	15	2	17			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145179633	G	T	intronic		1					LowEVS	18	3	21			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145180302	G	T	intronic		1					LowEVS	31	2	33			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145181425	T	A	intronic		1					LowEVS	23	2	25			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145182293	T	C	intronic		1					LowEVS	16	2	18			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145182702	T	C	intronic		1					LowEVS	15	2	17			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145183817	A	G	intronic		1					LowEVS	19	2	21			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145185840	G	T	intronic		1					LowEVS	29	2	31			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145185972	G	T	intronic		1					LowEVS	22	3	25			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145186661	G	T	intronic		1					LowEVS	16	2	18			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145187510	G	T	intronic		1					LowEVS	16	2	18			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145187930	G	T	intronic		1					LowEVS	9	2	11			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145195005	G	T	UTR5		1					LowEVS	23	2	25			
+MEF	endogenous	Adagrasib	caks-mep01-53-050-020	chr6	145195447	G	A	UTR5		1					LowEVS	14	2	16			
+H23	endogenous	Sotorasib	caks-h2301-50-050-010	chr12	25245351	C	A	coding	G12C	0	contamination	11	12	23	PASS	11	12	23			
+H23	endogenous	Adagrasib	caks-h2301-50-050-020	chr12	25245351	C	A	coding	G12C	0	PASS	5	23	28	PASS	5	23	28			
+H23	endogenous	Parental	caks-h2301-50-050-000	chr12	25245351	C	A	coding	G12C	0	PASS	5	21	26	PASS	5	22	27			
+MEF	transgene	Sotorasib	caks-mep01-53-050-010	hKRAS_G12C	351	A	C	coding	K117N	1	PASS	2	3	5	PASS	1	2	3	9	0	
+MEF	transgene	Adagrasib	caks-mep01-53-050-020	hKRAS_G12C	284	A	G	coding	H95R	1	PASS	0	6	6	LowEVS	0	6	6	10	0	

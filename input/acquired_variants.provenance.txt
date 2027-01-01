@@ -1,0 +1,4 @@
+acquired_variants.tsv, input of Script/figures/figure_2.R, Script/figures/figure_5.R and Script/mutations/acquired_variants_tables.R
+Made on 31 December 2026 by Script/mutations/acquired_variants_build.R from the Mutect2 (GATK 4.5.0.0; FilterMutectCalls 4.6.2.0 for the
+mouse cells) and Strelka2 (2.9.10) calls at full depth. Tools: Ensembl VEP 116 with its cache (GRCh38, GRCm39), bcftools 1.24, R 4.4.2.
+Cell lines only. The rule and the counts are in the README.

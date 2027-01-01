@@ -1,6 +1,6 @@
 ## ***************************
 ##
-## Script name: CNV__03_signatures.R
+## Script name: cnv__02_signatures.R
 ## Purpose of script:
 ## Author: mc
 ## Date Created: 2026-04-17
@@ -15,10 +15,10 @@
 
 
 # setting -------
-source("Scripts/config/environment.R")
+source("Script/utils/environment.R")
 setwd(DATA_DIR)
 
-source("Scripts/config/config_signatures.R")
+source("Script/utils/config_signatures.R")
 
 library(plyr)
 library(dplyr)

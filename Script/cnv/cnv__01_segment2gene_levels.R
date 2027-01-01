@@ -15,7 +15,7 @@
 
 
 # setting -------
-source("Scripts/config/environment.R")
+source("Script/utils/environment.R")
 setwd(DATA_DIR)
 
 
@@ -44,6 +44,7 @@ selected = c(
   
   , "Results/Sequenza/fromVCF//caks-mep01-53-050-000_vs_mef_COV5/sequenza_results_1/caks-mep01-53-050-000_segments_logR.txt"
   , "Results/Sequenza/fromVCF//caks-mep01-53-050-010_vs_mef_COV5/sequenza_results_1/caks-mep01-53-050-010_segments_logR.txt"
+  # this sample: an alternative Sequenza solution (folder altsol2); the other eight: the first solution
   , "Results/Sequenza/fromVCF//caks-mep01-53-050-020_vs_mef_COV5/sequenza_results_1_altsol2/caks-mep01-53-050-020_segments_logR.txt"
   
   

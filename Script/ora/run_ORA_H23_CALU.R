@@ -12,17 +12,31 @@
 #            input/go_list__20260214.rds
 # Outputs  : ora_H23.rds, ora_CALU.rds at the project root (full per-row tables)
 #
-# Sources Script/utils_ORA.R which auto-installs+loads the package set
-# (msigdbr, clusterProfiler, dplyr, forcats, ...).
+# Background: all genes annotated in the collection tested (the default of
+# clusterProfiler::enricher), not the genes tested for differential expression.
+#
+# Sources Script/utils/utils_ORA.R for ORA() and add_DOSE_measure_to_ORA().
 # =============================================================================
 
 .script_dir <- local({
   cargs <- commandArgs(trailingOnly = FALSE)
   f <- cargs[grepl("^--file=", cargs)]
-  if (length(f)) normalizePath(dirname(sub("^--file=", "", f[1])),
-                               mustWork = FALSE) else getwd()
+  if (length(f)) {
+    normalizePath(dirname(sub("^--file=", "", f[1])), mustWork = FALSE)
+  } else {
+    # Not started with Rscript (e.g. sourced in RStudio): walk up from the
+    # working directory to the folder that holds PanRAS.Rproj and point at
+    # Script/utils, so the "two levels up" rule below still finds the root.
+    d <- normalizePath(getwd(), mustWork = FALSE)
+    while (!file.exists(file.path(d, "PanRAS.Rproj")) && dirname(d) != d)
+      d <- dirname(d)
+    file.path(d, "Script", "utils")
+  }
 })
 .project_root <- normalizePath(file.path(.script_dir, "..", ".."), mustWork = FALSE)
+if (!dir.exists(file.path(.project_root, "input")))
+  stop("PanRAS project root not found: no input/ folder under ", .project_root,
+       ". Run with Rscript, or set the working directory inside the project.")
 INPUT_DIR <- file.path(.project_root, "input")
 
 source(file.path(.script_dir, "..", "utils", "utils_ORA.R"))

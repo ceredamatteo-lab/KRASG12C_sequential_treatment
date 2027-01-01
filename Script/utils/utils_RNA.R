@@ -15,19 +15,8 @@ pkgs = c( 'tidyverse'
 )
 
 
-lib = installed.packages()
-installed=pkgs %in% rownames(lib)
-not_installed = which(!installed)
-if(length(not_installed)>0){
-  for(i in not_installed) install.packages(pkgs[i], dependencies=T)
-}
-
-lib = installed.packages()
-installed=pkgs %in% rownames(lib)
-not_installed = which(!installed)
-if(length(not_installed)>0){
-  for(i in not_installed) BiocManager::install(pkgs[i])
-}
+not_installed = pkgs[!vapply(pkgs, requireNamespace, logical(1), quietly = TRUE)]
+if(length(not_installed)>0) stop("packages to install first: ", paste(not_installed, collapse = ", "))
 
 
 

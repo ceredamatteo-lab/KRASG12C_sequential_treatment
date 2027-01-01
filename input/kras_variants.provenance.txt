@@ -1,0 +1,12 @@
+kras_variants_cell_lines.tsv and kras_gene_models.tsv, inputs of Script/figures/figure_KRAS_mutations.R; figure_5.R reads the first
+Made on 31 December 2026 from the Mutect2 and Strelka2 calls at the KRAS loci. Cell lines only.
+
+Endogenous KRAS and Kras: calls against the normal sample, whatever their FILTER. Kept: G12C, and calls found in a resistant population
+and not in the parental one (neither
+caller reports the allele there with two or more reads), with allele fraction >= 0.05 and depth >= 5 in one caller and population frequency <= 0.01. For H23 only
+the exonic calls are on file, from alignments downsampled to the depth of the normal.
+KRAS-G12C transgene: calls of the resistant mouse cells (+4OHT) against the parental ones, on the contig hKRAS_G12C (the 567 bases of the
+KRAS-4B coding sequence). normal_ref and normal_alt are the reads of the parental cells in the same Mutect2 files.
+Corrected on 1 January 2027: five rows taken out (four alleles that Mutect2 or Strelka2 also report in the parental cells once alleles are
+left-aligned, one call with a single variant read), and the column region set by the gene models below (UTR3 for the 3' UTR).
+Gene models: Ensembl ENST00000311936 (GRCh38) and ENSMUST00000506217 (GRCm39).

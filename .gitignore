@@ -47,3 +47,8 @@ po/*~
 
 # RStudio Connect folder
 rsconnect/
+
+# macOS and R leftovers
+.DS_Store
+._*
+Rplots.pdf

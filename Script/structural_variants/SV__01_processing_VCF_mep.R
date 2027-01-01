@@ -1,20 +1,19 @@
 ## ***************************
 ##
-## Script name: caks_mep01_processing_vcf_files_SV.R
+## Script name: SV__01_processing_VCF_mep.R
 ## Purpose of script: filtering, annotations (VEP + annovar), pathogeneicity, oncogenic patheways
 ## Author: mc
 ## Date Created: 2026-04-18
 ##
 ## ***************************
 ##
-## Notes: based on point_00_mutation_catalogue.R, done on @PERALTA
-## conda env /hpcnfs/data/cgb/conda_envs/R4
+## Notes: based on point_00_mutation_catalogue.R
 ##   
 ## ***************************
 
 # setting -------
-DATA_DIR = "/hpcnfs/data/cgb/Ambrogio/WGS260402/"  
-source('/hpcnfs/data/cgb/Ambrogio/WGS260402/Scripts/config_filtering_sv__PERALTA.R')
+source("Script/utils/environment.R")
+source(file.path(DATA_DIR, "Scripts", "config_filtering_sv.R"))   # parse_manta_info, add_kegg_info, add_hallmarks_info; not in this repository, see README.md
 
 
 # libraries --------

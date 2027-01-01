@@ -24,7 +24,7 @@ library(ComplexHeatmap)
 
 
 # setting -----
-source('Script/utils//environment.R')
+source("Script/utils/environment.R")
 source("Script/utils/config_signatures.R")
 source("Script/utils/utils_RNA.R")
 
@@ -116,7 +116,7 @@ counts = readRDS('Rdata/H23_CALU_counts.rds')
 model_design = formula(~ cancertype + treatment + cancertype:treatment)
 
 dds = differential_expression_analysis( count_data  = counts[,c(counts_col_ids)]
-                                        ,sample_data = sample_data
+                                        ,sample_data = meta
                                         ,model_design = model_design
                                         ,cores = 1
                                         ,quiet = T) 
@@ -174,7 +174,7 @@ saveRDS(deg, 'Rdata/H23_CALU_deg.rds')
 deg = readRDS('Rdata/H23_CALU_deg.rds')
 
 
-supp = subset(deg, padj <= 0.01 & abs(log2FoldChange) > 0.5)
+supp = subset(deg, padj < 0.01 & abs(log2FoldChange) > 0.5)
 supp = supp[,c(1:9, 13)]
 write.csv(supp, 'Tables/Supplementary__H23_CALU_DEG.csv', quote = F, row.names = F)
 

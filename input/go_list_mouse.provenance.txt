@@ -1,0 +1,5 @@
+file: go_list_mouse.rds
+built: 2026-12-20 16:34
+msigdbr: 26.1.0
+species: Mus musculus
+collections: C2 CP:KEGG_LEGACY, H, C5 GO:BP, C2 CP:REACTOME, C2 CP:WIKIPATHWAYS

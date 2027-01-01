@@ -1,0 +1,28 @@
+Figure_KRAS_mutations.pdf, written by Script/figures/figure_KRAS_mutations.R
+date:       2027-01-01 17:18:05 CET
+script MD5: 201e1839b123f990e6729d09ecbb741d
+
+Inputs with their MD5 (an asterisk marks a file that is not the one the figure was made from):
+  ab0df7a9b83de59fcfe4005a9f55e21b   input/kras_variants_cell_lines.tsv
+  b3da908742a4991c26c914b6b10d2686   input/kras_gene_models.tsv
+
+R version 4.4.2 (2024-10-31)
+Platform: aarch64-apple-darwin20
+Running under: macOS 27.2.1
+
+Matrix products: default
+BLAS:   /Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/lib/libRblas.0.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.0
+
+locale:
+[1] C.UTF-8/C.UTF-8/C.UTF-8/C/C.UTF-8/C.UTF-8
+
+time zone: Europe/Rome
+tzcode source: internal
+
+attached base packages:
+[1] grid      stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2 tools_4.4.2   

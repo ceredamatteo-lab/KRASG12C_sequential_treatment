@@ -13,7 +13,7 @@
 ## ***************************
 
 
-source("Script/utils//environment.R")
+source("Script/utils/environment.R")
 setwd(DATA_DIR)
 
 
@@ -63,7 +63,7 @@ isNCGdriver = function(x, ncg, gene_identifier, organ = NULL, primarySite = NULL
     }  
     
     if(!is.null(organ)){
-      x$isNCG_cg_organ_system = ifelse(x$gene_name %in% unique(subset(ncg$cgc, organ_system == organ )$symbol), oragn ,'rest')
+      x$isNCG_cg_organ_system = ifelse(x$gene_name %in% unique(subset(ncg$cgc, organ_system == organ )$symbol), organ ,'rest')
       if (primarySite == 'colorectal'){
         organSite = 'colon'
         x$isNCG_hd_organ_system = ifelse(x$gene_name %in% unique(subset(ncg$healthy, organ_system == organ )$symbol), organ ,'rest')

@@ -1,6 +1,6 @@
 ## ***************************
 ##
-## Script name: SV__01_processing.R
+## Script name: SV__02_signatures.R
 ## Purpose of script:
 ## Author: mc
 ## Date Created: 2026-04-23
@@ -14,13 +14,14 @@
 
 
 # setting -------
-source("Scripts/config/environment.R")
+source("Script/utils/environment.R")
 setwd(DATA_DIR)
-source("Scripts/config/config_signatures.R")
+source("Script/utils/config_signatures.R")
 
 
 library(plyr)
 library(dplyr)
+library(tidyr)   # replace_na
 library(biomaRt)
 
 

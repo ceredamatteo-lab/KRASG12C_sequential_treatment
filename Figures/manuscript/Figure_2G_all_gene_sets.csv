@@ -1,0 +1,143 @@
+"collection","gene_set","population","inhibitor","direction","DEGs_in_set","rich_factor","adjusted_P"
+"KEGG","Ribosome","H23","Sotorasib","down",56,0.6364,5.797e-28
+"KEGG","Ribosome","H23","Adagrasib","down",48,0.5455,1.032e-24
+"KEGG","Ribosome","Calu-1","Adagrasib","down",75,0.8523,1.148e-53
+"KEGG","Axon guidance","H23","Sotorasib","up",41,0.3178,2.424e-05
+"KEGG","Axon guidance","H23","Adagrasib","up",31,0.2403,0.0001304
+"KEGG","Axon guidance","Calu-1","Sotorasib","down",25,0.1938,0.04905
+"KEGG","ECM receptor interaction","H23","Sotorasib","up",20,0.2381,0.06681
+"KEGG","ECM receptor interaction","H23","Adagrasib","down",17,0.2024,0.05231
+"KEGG","ECM receptor interaction","H23","Adagrasib","up",17,0.2024,0.0577
+"KEGG","ECM receptor interaction","Calu-1","Sotorasib","up",19,0.2262,0.01632
+"KEGG","ECM receptor interaction","Calu-1","Adagrasib","up",20,0.2381,0.08949
+"KEGG","Focal adhesion","H23","Sotorasib","up",45,0.2261,0.01237
+"KEGG","Focal adhesion","H23","Adagrasib","up",35,0.1759,0.01707
+"KEGG","Focal adhesion","Calu-1","Sotorasib","down",32,0.1608,0.06266
+"KEGG","p53 signalling pathway","H23","Sotorasib","up",17,0.25,0.06681
+"KEGG","p53 signalling pathway","Calu-1","Adagrasib","up",17,0.25,0.08949
+"KEGG","Cell adhesion molecules (CAMs)","H23","Sotorasib","down",29,0.2148,0.06542
+"KEGG","Cell adhesion molecules (CAMs)","Calu-1","Adagrasib","up",31,0.2296,0.03507
+"KEGG","Calcium signalling pathway","H23","Adagrasib","down",31,0.1742,0.02386
+"KEGG","Calcium signalling pathway","Calu-1","Sotorasib","up",29,0.1629,0.08761
+"KEGG","Calcium signalling pathway","Calu-1","Adagrasib","up",38,0.2135,0.03507
+"KEGG","Melanogenesis","H23","Sotorasib","up",28,0.2772,0.009007
+"KEGG","Melanogenesis","Calu-1","Sotorasib","up",19,0.1881,0.08761
+"KEGG","Gap junction","H23","Sotorasib","up",28,0.3111,0.001471
+"KEGG","Gap junction","H23","Adagrasib","up",17,0.1889,0.09657
+"KEGG","ABC transporters","H23","Sotorasib","up",14,0.3182,0.0227
+"KEGG","ABC transporters","H23","Adagrasib","up",12,0.2727,0.02152
+"KEGG","MAPK signalling pathway","H23","Sotorasib","up",51,0.191,0.07596
+"KEGG","MAPK signalling pathway","H23","Adagrasib","down",44,0.1648,0.01121
+"KEGG","Adherens junction","H23","Sotorasib","up",21,0.2877,0.01237
+"KEGG","Long-term potentiation","H23","Sotorasib","up",19,0.2714,0.02763
+"KEGG","Oocyte meiosis","H23","Sotorasib","up",30,0.2655,0.009484
+"KEGG","Tight junction","H23","Sotorasib","up",29,0.2197,0.06254
+"KEGG","Regulation of actin cytoskeleton","H23","Sotorasib","up",42,0.1972,0.07596
+"KEGG","GnRH signalling pathway","H23","Sotorasib","up",23,0.2277,0.06817
+"KEGG","Phosphatidylinositol signalling system","H23","Sotorasib","up",19,0.25,0.0605
+"KEGG","Phosphatidylinositol signalling system","Calu-1","Sotorasib","up",18,0.2368,0.01632
+"KEGG","Neurotrophin signalling pathway","H23","Sotorasib","up",30,0.2381,0.02482
+"KEGG","Neurotrophin signalling pathway","Calu-1","Sotorasib","down",23,0.1825,0.06167
+"KEGG","Vascular smooth muscle contraction","H23","Sotorasib","up",25,0.2155,0.08387
+"KEGG","Apoptosis","H23","Sotorasib","up",20,0.2299,0.07853
+"KEGG","ErbB signalling pathway","Calu-1","Sotorasib","down",18,0.2069,0.06167
+"KEGG","Cell cycle","H23","Sotorasib","up",32,0.256,0.009986
+"KEGG","Progesterone mediated oocyte maturation","H23","Sotorasib","up",23,0.2706,0.01599
+"KEGG","Aminoacyl-tRNA biosynthesis","H23","Sotorasib","down",14,0.3415,0.01228
+"KEGG","Long-term depression","H23","Sotorasib","up",18,0.2571,0.0582
+"KEGG","Insulin signalling pathway","H23","Sotorasib","up",30,0.219,0.06254
+"Hallmarks","Epithelial–mesenchymal transition","H23","Sotorasib","down",40,0.2,0.02102
+"Hallmarks","Epithelial–mesenchymal transition","H23","Sotorasib","up",76,0.38,2.536e-08
+"Hallmarks","Epithelial–mesenchymal transition","H23","Adagrasib","down",37,0.185,0.003374
+"Hallmarks","Epithelial–mesenchymal transition","H23","Adagrasib","up",57,0.285,7.837e-06
+"Hallmarks","Epithelial–mesenchymal transition","Calu-1","Sotorasib","down",42,0.21,0.002514
+"Hallmarks","Epithelial–mesenchymal transition","Calu-1","Sotorasib","up",55,0.275,4.639e-07
+"Hallmarks","Epithelial–mesenchymal transition","Calu-1","Adagrasib","up",66,0.33,1.907e-07
+"Hallmarks","TNFα signalling via NF-κB","H23","Sotorasib","down",40,0.2,0.02102
+"Hallmarks","TNFα signalling via NF-κB","H23","Sotorasib","up",56,0.28,0.0121
+"Hallmarks","TNFα signalling via NF-κB","H23","Adagrasib","down",51,0.255,1.619e-08
+"Hallmarks","TNFα signalling via NF-κB","H23","Adagrasib","up",48,0.24,0.003479
+"Hallmarks","TNFα signalling via NF-κB","Calu-1","Sotorasib","down",62,0.31,9.31e-12
+"Hallmarks","TNFα signalling via NF-κB","Calu-1","Adagrasib","down",64,0.32,7.724e-09
+"Hallmarks","TNFα signalling via NF-κB","Calu-1","Adagrasib","up",47,0.235,0.06089
+"Hallmarks","Interferon alpha response","H23","Sotorasib","up",32,0.3299,0.007321
+"Hallmarks","Interferon alpha response","H23","Adagrasib","up",43,0.4433,1.966e-10
+"Hallmarks","Interferon alpha response","Calu-1","Sotorasib","down",20,0.2062,0.06198
+"Hallmarks","Interferon alpha response","Calu-1","Adagrasib","up",64,0.6598,8.557e-26
+"Hallmarks","Interferon gamma response","H23","Sotorasib","up",53,0.265,0.03411
+"Hallmarks","Interferon gamma response","H23","Adagrasib","up",66,0.33,2.254e-09
+"Hallmarks","Interferon gamma response","Calu-1","Sotorasib","down",38,0.19,0.01909
+"Hallmarks","Interferon gamma response","Calu-1","Adagrasib","up",87,0.435,3.891e-18
+"Hallmarks","UV response down","H23","Sotorasib","up",50,0.3472,9.32e-05
+"Hallmarks","UV response down","H23","Adagrasib","up",46,0.3194,3.75e-06
+"Hallmarks","UV response down","Calu-1","Sotorasib","down",30,0.2083,0.01514
+"Hallmarks","UV response down","Calu-1","Sotorasib","up",33,0.2292,0.003331
+"Hallmarks","UV response down","Calu-1","Adagrasib","down",33,0.2292,0.05949
+"Hallmarks","UV response down","Calu-1","Adagrasib","up",34,0.2361,0.0898
+"Hallmarks","Estrogen response early","H23","Sotorasib","down",41,0.205,0.02102
+"Hallmarks","Estrogen response early","H23","Adagrasib","down",38,0.19,0.002082
+"Hallmarks","Estrogen response early","Calu-1","Sotorasib","down",34,0.17,0.08065
+"Hallmarks","Estrogen response early","Calu-1","Sotorasib","up",46,0.23,0.0004156
+"Hallmarks","Estrogen response early","Calu-1","Adagrasib","down",46,0.23,0.01425
+"Hallmarks","Estrogen response early","Calu-1","Adagrasib","up",51,0.255,0.009775
+"Hallmarks","Hypoxia","H23","Sotorasib","up",70,0.35,2.167e-06
+"Hallmarks","Hypoxia","H23","Adagrasib","up",49,0.245,0.002079
+"Hallmarks","Hypoxia","Calu-1","Sotorasib","down",34,0.17,0.08065
+"Hallmarks","Hypoxia","Calu-1","Sotorasib","up",45,0.225,0.0007176
+"Hallmarks","mTORC1 signalling","H23","Sotorasib","up",71,0.355,1.364e-06
+"Hallmarks","mTORC1 signalling","H23","Adagrasib","up",52,0.26,0.0002952
+"Hallmarks","Estrogen response late","H23","Adagrasib","down",33,0.165,0.02099
+"Hallmarks","Estrogen response late","Calu-1","Sotorasib","up",48,0.24,0.0001638
+"Hallmarks","Estrogen response late","Calu-1","Adagrasib","up",54,0.27,0.002284
+"Hallmarks","Cholesterol homeostasis","H23","Sotorasib","up",24,0.3243,0.02697
+"Hallmarks","Cholesterol homeostasis","H23","Adagrasib","up",20,0.2703,0.0265
+"Hallmarks","Cholesterol homeostasis","Calu-1","Sotorasib","up",21,0.2838,0.002099
+"Hallmarks","Glycolysis","H23","Sotorasib","up",63,0.315,0.0002133
+"Hallmarks","Glycolysis","H23","Adagrasib","down",30,0.15,0.09494
+"Hallmarks","Glycolysis","H23","Adagrasib","up",45,0.225,0.01652
+"Hallmarks","Apoptosis","H23","Adagrasib","down",30,0.1863,0.007421
+"Hallmarks","Apoptosis","Calu-1","Sotorasib","down",34,0.2112,0.007224
+"Hallmarks","Androgen response","H23","Sotorasib","up",28,0.2772,0.0867
+"Hallmarks","Androgen response","H23","Adagrasib","up",23,0.2277,0.09006
+"Hallmarks","Androgen response","Calu-1","Adagrasib","up",26,0.2574,0.07958
+"Hallmarks","KRAS signalling up","H23","Sotorasib","down",37,0.185,0.08224
+"Hallmarks","KRAS signalling up","H23","Adagrasib","down",36,0.18,0.00564
+"Hallmarks","KRAS signalling up","Calu-1","Sotorasib","down",47,0.235,6.365e-05
+"Hallmarks","KRAS signalling up","Calu-1","Adagrasib","down",42,0.21,0.08262
+"Hallmarks","p53 pathway","H23","Sotorasib","down",42,0.21,0.02102
+"Hallmarks","p53 pathway","H23","Adagrasib","down",39,0.195,0.001399
+"Hallmarks","p53 pathway","Calu-1","Sotorasib","down",35,0.175,0.06198
+"Hallmarks","p53 pathway","Calu-1","Adagrasib","up",45,0.225,0.0898
+"Hallmarks","Angiogenesis","H23","Sotorasib","up",13,0.3611,0.04784
+"Hallmarks","Angiogenesis","H23","Adagrasib","up",11,0.3056,0.0588
+"Hallmarks","Angiogenesis","Calu-1","Adagrasib","down",11,0.3056,0.09416
+"Hallmarks","G2M checkpoint","H23","Sotorasib","up",67,0.335,1.535e-05
+"Hallmarks","G2M checkpoint","H23","Adagrasib","up",54,0.27,7.625e-05
+"Hallmarks","G2M checkpoint","Calu-1","Sotorasib","down",35,0.175,0.06198
+"Hallmarks","IL2–STAT5 signalling","H23","Adagrasib","down",35,0.1759,0.007421
+"Hallmarks","IL2–STAT5 signalling","Calu-1","Sotorasib","down",35,0.1759,0.06198
+"Hallmarks","Mitotic spindle","H23","Sotorasib","up",67,0.3367,1.535e-05
+"Hallmarks","Mitotic spindle","H23","Adagrasib","up",46,0.2312,0.009348
+"Hallmarks","Apical surface","H23","Sotorasib","down",13,0.2955,0.02102
+"Hallmarks","Apical surface","Calu-1","Adagrasib","up",13,0.2955,0.0898
+"Hallmarks","Reactive oxygen species pathway","H23","Sotorasib","up",18,0.3673,0.01901
+"Hallmarks","Notch signalling","H23","Adagrasib","down",8,0.25,0.06394
+"Hallmarks","Notch signalling","Calu-1","Adagrasib","up",11,0.3438,0.0721
+"Hallmarks","Myogenesis","H23","Sotorasib","up",53,0.265,0.03411
+"Hallmarks","Myogenesis","Calu-1","Sotorasib","up",47,0.235,0.0002495
+"Hallmarks","Myogenesis","Calu-1","Adagrasib","up",45,0.225,0.0898
+"Hallmarks","Apical junction","Calu-1","Sotorasib","up",38,0.19,0.0427
+"Hallmarks","Apical junction","Calu-1","Adagrasib","up",51,0.255,0.009775
+"Hallmarks","TGF-β signalling","H23","Adagrasib","down",13,0.2407,0.01549
+"Hallmarks","Xenobiotic metabolism","Calu-1","Sotorasib","up",37,0.185,0.06443
+"Hallmarks","Inflammatory response","Calu-1","Sotorasib","down",35,0.1741,0.06198
+"Hallmarks","Inflammatory response","Calu-1","Adagrasib","up",48,0.2388,0.04712
+"Hallmarks","Complement","H23","Adagrasib","up",41,0.204,0.09006
+"Hallmarks","Complement","Calu-1","Adagrasib","up",45,0.2239,0.0898
+"Hallmarks","Peroxisome","H23","Sotorasib","up",30,0.2885,0.04773
+"Hallmarks","Unfolded protein response","H23","Sotorasib","down",26,0.2301,0.02102
+"Hallmarks","Unfolded protein response","H23","Adagrasib","down",22,0.1947,0.01516
+"Hallmarks","Adipogenesis","H23","Sotorasib","up",50,0.25,0.09352
+"Hallmarks","Adipogenesis","H23","Adagrasib","up",42,0.21,0.0588
+"Hallmarks","E2F targets","H23","Sotorasib","up",53,0.265,0.03411
+"Hallmarks","MYC targets V1","Calu-1","Adagrasib","down",54,0.27,6.093e-05

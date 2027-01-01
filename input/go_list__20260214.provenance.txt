@@ -1,0 +1,6 @@
+file: go_list__20260214.rds
+built: 14 February 2026; the msigdbr release was not recorded
+content used here: kegg (80 pathways of MSigDB C2 CP:KEGG_LEGACY, of the classes Cellular Processes, Environmental Information
+Processing, Genetic Information Processing and Organismal Systems) and hallmarks (the 50 sets of MSigDB H)
+check of 31 December 2026 against msigdbr 26.1.0 (MSigDB 2026.1.Hs): 7,518 of the 7,524 pairs of set and gene of kegg and 7,323 of
+the 7,325 of hallmarks are the same
