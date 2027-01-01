@@ -1,5 +1,5 @@
 # Over-representation split by direction, shared by panel G of Figure 2, panel H of Figure 5 and their
-# supplementary versions with all gene sets. Tested by Script/tests/test_ora_split.R.
+# supplementary versions with all gene sets.
 
 .ORA_WORDS <- c(Ecm = "ECM", P53 = "p53", Cams = "(CAMs)", Abc = "ABC", Tnfa = "TNF\u03b1", Nfkb = "NF-\u03baB", Uv = "UV", Dn = "down",
                 Mtorc1 = "mTORC1", Mapk = "MAPK", Kras = "KRAS", Tgf = "TGF", Il2 = "IL2", Il6 = "IL6", Jak = "JAK", Stat3 = "STAT3",

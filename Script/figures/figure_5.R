@@ -15,7 +15,7 @@
 #   +4OHT   endogenous KRas removed ("Rasless")      MEP in the project files
 # Whole-genome data exist for +4OHT only (panels A to F); expression data for both (G to J).
 #
-#   A  circos, parental +4OHT cells, with the two hand-made changes of Script/circos/mep_manual_overrides.R
+#   A  circos, parental +4OHT cells, with two hand-made changes (see prep_circos)
 #   B  acquired high-impact variants, marked for MAPK/ERK and cancer genes: input/acquired_variants.tsv, written by
 #      Script/mutations/acquired_variants_build.R (all acquired variants: Script/mutations/acquired_variants_tables.R)
 #   C  coding variants of the human KRAS-G12C transgene, each stem as tall as its allele fraction
@@ -85,8 +85,7 @@ OUT_DIR     <- file.path(.project_root, "Figures", "manuscript")
 OUT_PDF     <- file.path(OUT_DIR, "Figure_5.pdf")
 OUT_RECORD  <- file.path(OUT_DIR, "Figure_5_run_record.txt")
 SOURCED <- c("Script/utils/utils_signatures.R",          # MPAS_GENES, MPAS_GENES_MOUSE
-             "Script/utils/utils_ora_split.R",           # split_ora, plot_ora_split
-             "Script/circos/mep_manual_overrides.R")     # MEP_STRIP_CNV_LABELS, MEP_MANUAL_SV: the two hand-made changes of the circos
+             "Script/utils/utils_ora_split.R")           # split_ora, plot_ora_split
 for (f in SOURCED) source(file.path(.project_root, f))
 
 # ---- inputs: the files the manuscript figure was made from, with their MD5 ---------------
@@ -246,9 +245,13 @@ prep_circos <- function(key) {
   plotted <- unique(c(intersect(c("Myc", "Trp53"), hit), ras84_hit, intersect(RAS_FAMILY, hit)))
   genes <- gene_sig %>% filter(gene_name %in% plotted) %>%
     mutate(hit_amp = gene_name %in% amp, hit_loss = gene_name %in% loss, hit_sv = gene_name %in% svg)
-  # The two hand-made changes of Script/circos/mep_manual_overrides.R:
+  # Two hand-made changes. The cells are HRas-/-; NRas-/-, and the tables do not show the two knockouts:
   # 1. the genes of MEP_STRIP_CNV_LABELS lose their copy-number label and are labelled as SV hits only;
   # 2. each event of MEP_MANUAL_SV, which stands for the genotype of the model and not for a call, is drawn as a tick at the start of its gene, and the gene is labelled as an SV hit.
+  MEP_STRIP_CNV_LABELS <- c("Hras", "Nras")
+  MEP_MANUAL_SV <- list(
+    list(symbol = "Nras", human_symbol = "NRAS", SVTYPE = "DEL", ALT = "<DEL>")
+  )
   genes$hit_amp[genes$gene_name %in% MEP_STRIP_CNV_LABELS] <- FALSE
   genes$hit_loss[genes$gene_name %in% MEP_STRIP_CNV_LABELS] <- FALSE
   manual <- character(0)

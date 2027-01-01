@@ -13,7 +13,7 @@ R 4.4 or later, on a system with cairo (on macOS, XQuartz).
 
 ```r
 install.packages(c("dplyr", "tidyr", "tibble", "stringr", "purrr", "forcats", "stringi", "ggplot2", "ggalluvial",
-                   "circlize", "msigdbr", "data.table", "writexl", "testthat", "BiocManager"))
+                   "circlize", "msigdbr", "data.table", "writexl", "BiocManager"))
 BiocManager::install(c("ComplexHeatmap", "clusterProfiler", "DOSE"))
 ```
 
@@ -37,8 +37,7 @@ files can differ in their bytes, and the figure scripts then warn that an input 
 | `Script/figures/figure_KRAS_mutations.R` | `Figures/manuscript/Figure_KRAS_mutations.pdf`: mutations of KRAS itself |
 | `Script/mutations/acquired_variants_tables.R` | `Tables/Supplementary_Table_acquired_variants_H23_Calu-1.xlsx`, `Tables/Supplementary_Table_acquired_variants_mouse.xlsx` |
 
-Panels 2G and 5H and their supplementary versions are drawn by `Script/utils/utils_ora_split.R`. Its tests run with
-`Rscript -e 'testthat::test_file("Script/tests/test_ora_split.R")'`.
+Panels 2G and 5H and their supplementary versions are drawn by `Script/utils/utils_ora_split.R`.
 
 The figure scripts read the `ora_*.rds` tables, so the two ORA scripts come first; the tables are also in the repository. The
 other panels of Figure 3 are bench data.
@@ -91,7 +90,7 @@ the sample names of the counts tables the second digit of the last code is the p
 - **Mouse copy number:** genes go by their human orthologue. Mouse genes without one are not in panels 5D to 5F, and mouse genes
   that share one are counted once.
 - **Hand-made marks:** in the circos plot of Figure 5A, Nras is drawn as deleted and Hras and Nras have no copy-number label.
-  This stands for the genotype of the model (HRas-/-; NRas-/-) and is not a call (`Script/circos/mep_manual_overrides.R`).
+  This stands for the genotype of the model (HRas-/-; NRas-/-) and is not a call (`prep_circos` in `Script/figures/figure_5.R`).
 
 ## How the inputs were made
 
